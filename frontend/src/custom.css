@@ -1,0 +1,87 @@
+:root {
+  --uc-bg: #0b1120;
+  --uc-surface: #131c31;
+  --uc-border: #23304d;
+  --uc-accent: #e11d48;
+  --uc-accent-hover: #be123c;
+  --uc-text: #f1f5f9;
+  --uc-muted: #94a3b8;
+}
+
+body.uc-theme {
+  background-color: var(--uc-bg) !important;
+  color: var(--uc-text);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.uc-navbar {
+  background: linear-gradient(90deg, #090d16 0%, #1e1024 100%) !important;
+  border-bottom: 1px solid var(--uc-border);
+}
+
+.uc-navbar .nav-link.active {
+  color: #fb7185 !important;
+  font-weight: 600;
+  border-bottom: 2px solid var(--uc-accent);
+}
+
+.card,
+.bg-white {
+  background-color: var(--uc-surface) !important;
+  color: var(--uc-text) !important;
+  border: 1px solid var(--uc-border) !important;
+}
+
+.text-muted {
+  color: var(--uc-muted) !important;
+}
+
+.form-control,
+.form-select,
+.input-group-text {
+  background-color: #0f172a !important;
+  color: var(--uc-text) !important;
+  border-color: var(--uc-border) !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--uc-accent) !important;
+  box-shadow: 0 0 0 0.2rem rgba(225, 29, 72, 0.25) !important;
+}
+
+.btn-primary {
+  background-color: var(--uc-accent) !important;
+  border-color: var(--uc-accent) !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--uc-accent-hover) !important;
+  border-color: var(--uc-accent-hover) !important;
+}
+
+.btn-outline-primary {
+  color: #fb7185 !important;
+  border-color: var(--uc-accent) !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--uc-accent) !important;
+  color: #fff !important;
+}
+
+.table {
+  color: var(--uc-text) !important;
+}
+
+.table-light th {
+  background-color: #0f172a !important;
+  color: #cbd5e1 !important;
+  border-color: var(--uc-border) !important;
+}
+
+.table td {
+  border-color: var(--uc-border) !important;
+  background-color: transparent !important;
+  color: var(--uc-text) !important;
+}
